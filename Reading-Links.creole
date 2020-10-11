@@ -3,7 +3,8 @@ In order of Criticality (with no knowledge of your current ability)
 Main books 
 
 O' Site
-Name ,Title ,Link 
+Name ,Title ,Link
+
 Shari Lawrence Pfleeger  Charles P. Pfleeger  Jonathan Margulies,Security in Computing,https://learning.oreilly.com/library/view/security-in-computing/9780134085074/
 S. Rao Vallabhaneni,CISSP Practice: 2 250 Questions  Answers  and Explanations for Passing the Test,https://learning.oreilly.com/library/view/cissp-practice-2250/9781118105948/
 J. Michael Stewart,Network Security  Firewalls  and VPNs,https://learning.oreilly.com/library/view/network-security-firewalls/9780763791308/
