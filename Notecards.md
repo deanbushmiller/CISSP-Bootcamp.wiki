@@ -1,5 +1,6 @@
 <p><br></p>
-<p>Nothing is as good as flashcards when starting a learning process.</p>
+<p>Nothing is as good as Notecards when starting a learning process.</p>
+<p>You need a good process for building them. We discuss this in the first part of Day 1 </p>
 <p>Students who used flashcards had significantly higher exam scores overall than those students who did not use flashcards at all.</p>
 <p>I believe flashcards provide a significant advantage in the next stage of learning, when we read, do cases, dialogue in class.</p>
 <p><br></p>
