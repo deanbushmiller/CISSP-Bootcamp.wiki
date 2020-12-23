@@ -15,13 +15,14 @@ BootCamp Process:
 5. Downloads/links/quizzes
 6. 10 topics from 8 domains
 
-For each topic 
-One Concept
-Threats & Controls
-Case process
-One Exam question
-Q&A
+For each topic:
+A. One Concept
+B. Threats & Controls
+C. Case process
+D. One Exam question
+E. Q&A
 Next topic
+
 
 Someone will try to sell you a shortcut. There are no shortcuts. There is no all-in-one.
 
