@@ -1,23 +1,23 @@
-Source web site: http://www.softpanorama.org/Access_control/role_engineering.shtml
-
-All content is the property of the original sourced author – Case concept is Property of ExpandingSecurity.com please see VMLT.com website for input of case data and analysis techniques.
-
-SPECIAL – Something is wrong- Can you figure it out?
-
-With the past noise about SOX compliance one of the few things that would make sense was the implementation of RBAC under the sauce of SOX compliance.  Most of SOX activity resembled Y2K craze and also was equally useless,   expensive and superficial effort that benefited mainly large auditing firms and (to a lesser extent) companies with semi-useless or harmful security products. But good managers have has a unique opportunity to play their cards more intelligently and persuade upper-level PHBs to implement RBAC as panacea against all SOX-defined ills.  Persuading higher level managers to implement RBAC under SOX-compliance sauce was actually relatively easy as  SOX did not even specify what are "adequate internal control", nor which solutions organizations must implement in order to meet this particular requirement. In this case using RMAC as "adequate integral control" solution makes a lot of sense.
-This opportunity to implement RBAC is now a water under the bridge but that does not mean that such opportunities will never arise again. This page tries to point you to the relevant resources. Solaris 10 and 11 has RBAC built-in, but other commercial Unixes have now implementation too (AIX 6 is one example).
-Role-based access control (RBAC) was introduced in 1992 by David Ferraiolo and Rick Kuhn of the NIST. In April of 2004 the American National Standards Institute approved Standard 359-2004: American National Standard for Information Technology—Role Based Access Control. NIST maintains a Web site dedicated to RBAC at http://csrc.nist.gov/rbac. There are two key principles of role-based access control:
-Granting of access is based on the user’s role rather than his or her identity. A user has access rights and privileges based on the assigned role.
-Roles define  access rights and privileges based on job authority and responsibilities within a job function. Permissions are grouped by role name.
-From the point of view of security theory RBAC bases access control decisions on the functions a user is allowed to perform within an organization. The users cannot pass access permissions on to other users at their discretion. This is a fundamental difference between RBAC and DAC. That means that RBAC is in fact a form of mandatory access control, but unlike a typical MAC environment it is not based on multilevel security requirements (clearances and security labels). As defined in the TCSEC, MAC is:
-A means of restricting access to objects based on the sensitivity (as represented by a label) of the information contained in the objects and the formal authorization (i.e. clearance) of subjects to access information of such sensitivity. [Orangebook]
-RBAC can lower the cost and complexity of security administration of large servers. RBAC organize privileges into roles.
-In large organizations, the application owners do not  "own'' the information of the application for which he/she is responsible. For these organizations, the corporation itself or even some government agency is the actual "owner'' of system objects and application owner is simply a custodian.
-The act of granting membership and specifying transactions for a role is loosely analogous to the process of clearing users (granting membership) and the labeling (association of operational sensitivities) of objects.
-Unlike MAC where the main focus is on capability: who can read what information within a role-based system, the principal concern in RBAC is protecting the integrity of information: "who can perform what actions on what information''
-A role can be thought of as a set of transactions that a user or set of users can perform within the context of an organization. Membership in a role is granted and revoked by a system administrator.
-Roles are group oriented; the simplest model of roles is probably Unix groups implementation
-The key questions here are:
-Can roles be hierarchical (in Unix groups the answer is no).
-What privileges can be assigned or revoked (in Unix group only regular RWX privileges.
-What is the logging mechanism used for switching into the role and switching back to your original identity.
+<ol> 
+<p>All content is the property of the original sourced author – Case concept is Property of ExpandingSecurity.com please see VMLT.com website for input of case data and analysis techniques.</p>
+<p>These articles have been snipped- Pleas read to stop point for class<br></p>
+<p>SPECIAL – Something is wrong- Can you figure it out? <br></p>
+<li>With the past noise about SOX compliance one of the few things that would make sense was the implementation of RBAC under the sauce of SOX compliance.  Most of SOX activity resembled Y2K craze and also was equally useless,   expensive and superficial effort that benefited mainly large auditing firms and (to a lesser extent) companies with semi-useless or harmful security products. But good managers have has a unique opportunity to play their cards more intelligently and persuade upper-level PHBs to implement RBAC as panacea against all SOX-defined ills.  Persuading higher level managers to implement RBAC under SOX-compliance sauce was actually relatively easy as  SOX did not even specify what are "adequate internal control", nor which solutions organizations must implement in order to meet this particular requirement. In this case using RMAC as "adequate integral control" solution makes a lot of sense.
+</li><li>This opportunity to implement RBAC is now a water under the bridge but that does not mean that such opportunities will never arise again. This page tries to point you to the relevant resources. Solaris 10 and 11 has RBAC built-in, but other commercial Unixes have now implementation too (AIX 6 is one example).
+</li><li>Role-based access control (RBAC) was introduced in 1992 by David Ferraiolo and Rick Kuhn of the NIST. In April of 2004 the American National Standards Institute approved Standard 359-2004: American National Standard for Information Technology—Role Based Access Control. NIST maintains a Web site dedicated to RBAC at http://csrc.nist.gov/rbac. There are two key principles of role-based access control:
+</li><li>Granting of access is based on the user’s role rather than his or her identity. A user has access rights and privileges based on the assigned role.
+</li><li>Roles define  access rights and privileges based on job authority and responsibilities within a job function. Permissions are grouped by role name.
+</li><li>From the point of view of security theory RBAC bases access control decisions on the functions a user is allowed to perform within an organization. The users cannot pass access permissions on to other users at their discretion. This is a fundamental difference between RBAC and DAC. That means that RBAC is in fact a form of mandatory access control, but unlike a typical MAC environment it is not based on multilevel security requirements (clearances and security labels). As defined in the TCSEC, MAC is:
+</li><li>A means of restricting access to objects based on the sensitivity (as represented by a label) of the information contained in the objects and the formal authorization (i.e. clearance) of subjects to access information of such sensitivity. [Orangebook]
+</li><li>RBAC can lower the cost and complexity of security administration of large servers. RBAC organize privileges into roles.
+</li><li>In large organizations, the application owners do not  "own'' the information of the application for which he/she is responsible. For these organizations, the corporation itself or even some government agency is the actual "owner'' of system objects and application owner is simply a custodian.
+</li><li>The act of granting membership and specifying transactions for a role is loosely analogous to the process of clearing users (granting membership) and the labeling (association of operational sensitivities) of objects.
+</li><li>Unlike MAC where the main focus is on capability: who can read what information within a role-based system, the principal concern in RBAC is protecting the integrity of information: "who can perform what actions on what information''
+</li><li>A role can be thought of as a set of transactions that a user or set of users can perform within the context of an organization. Membership in a role is granted and revoked by a system administrator.
+</li><li>Roles are group oriented; the simplest model of roles is probably Unix groups implementation
+</li><li>The key questions here are:
+</li><li>Can roles be hierarchical (in Unix groups the answer is no).
+</li><li>What privileges can be assigned or revoked (in Unix group only regular RWX privileges.
+</li><li>What is the logging mechanism used for switching into the role and switching back to your original identity.
+</li><li>
+</ol>
