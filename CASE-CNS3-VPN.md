@@ -4,8 +4,7 @@ xx 20200107
 <p>Source: https://www.theregister.com/2020/01/08/travelex_update/<br></p>
 
 <ol>  
-<li>
-</li><li>The Six Million Dollar Scam: London cops probe Travelex cyber-ransacking amid reports of £m ransomware demand, wide-open VPN server holes.	
+<li>The Six Million Dollar Scam: London cops probe Travelex cyber-ransacking amid reports of £m ransomware demand, wide-open VPN server holes.	
 </li><li>More than a week after its website and online services were taken offline by malware, foreign currency super-exchange Travelex continues to battle through what has become an increasingly damaging outage that may have unpatched VPN servers at its heart.
 </li><li>London's Metropolitan Police confirmed to El Reg on Tuesday its officers are probing the cyber-break-in. While the capital's cops declined to name a specific victim, a spokesperson told us: "On Thursday, 2 January the Met’s Cyber Crime Team were contacted with regards to a reported ransomware attack involving a foreign currency exchange. Enquiries into the circumstances are ongoing."
 </li><li>Earlier, we learned the identity of the software nasty that infected the UK-headquartered biz and encrypted its files: the Sodinokibi Windows ransomware. And its criminal masterminds have demanded $6m (£4.6m) from Travelex to restore the scrambled data, according to the Beeb.
