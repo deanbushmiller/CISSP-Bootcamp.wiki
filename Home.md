@@ -1,16 +1,4 @@
 Welcome to the CISSP-Bootcamp wiki!
-CASE ANT1 PenT
-CASE CNS3 VPN
-CASE DEV1 SDLC
-CASE DEV5 COTS
-CASE IAM2 M.D.RBAC
-CASE KAS1 Classif
-CASE OPS4 IDS
-CASE OPS5 BCP
-CASE SAE3 Model
-CASE SRM3 Gov
-Notecards
-Reading Links
 
 Anecdotal passes by "your friend" or a "person you met" are single data points. Well-meaning-trusted but miss informed. You need someone who has collected data for 1000's of students who have passed and failed. This plan is the summary of that data and my training for the past 20 years.  Simply: follow my plan, you will pass. This plan is 8 hours of my 50 hour course. In my full 50 hour class all 50 major topics are covered AND the for each loop below has more components. You do not need me after you learn and apply the plan. You do need to work the plan for 60-120 hours to pass.
 
@@ -45,3 +33,4 @@ Glossary: CISSP-glossary2021-v6.zip
 Overview: 
 Reading links: 2021 CISSP Domain Topic Core Readings mindmap- in main download.
 Mindmaps zipped in the main download.
+Case links are on the right as separate wiki pages.
