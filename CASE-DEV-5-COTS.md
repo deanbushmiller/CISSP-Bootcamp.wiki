@@ -1,4 +1,6 @@
 <ol> 
+<p>All content is the property of the original sourced author – Case concept is Property of ExpandingSecurity.com please see VMLT.com website for input of case data and analysis techniques.</p>
+<p>These articles have been snipped- Pleas read first for class<br></p>
 <li>https://www.crn.com/news/security/connectwise-tool-used-as-entry-point-in-texas-ransomware-attack</li>
     <li>An on-premises version of ConnectWise Control was used to seed the endpoints in a ransomware attack in Texas last month, and ConnectWise is working with law enforcement as it investigates how the attack happened and who carried it out, ConnectWise
         Chief Information and Security Officer John Ford told CRN.</li>
@@ -24,7 +26,7 @@
     </li>
     <li>As much as the company has been battered by the spike in ransomware attacks nationwide, ConnectWise has moved to become recognized as a leader in best security practices and educating MSPs about the risks to their networks, said Ford.</li>
     <li>ConnectWise recently said that it is forming a Technology Solution Provider Information Sharing and Analysis Organization to “join hands with all of the vendors out there.”</li>
-    <li>#3</li>
+    <li>STOP READING FOR CLASS</li>
     <li>Techical details from Infraguard</li>
     <li>This is new information that we have asked to be able to share specifically with this group.&nbsp; The MSP was using a Remote Monitoring and Management product called ScreenConnect (now called ConnectWise).&nbsp; This software gave administrative
         rights to the machines it was installed on.&nbsp; We learned on Monday it has been used in another event (non-governmental) that has not yet made it into the public domain.&nbsp; Other RMM tools we've seen reports on having been used in other
