@@ -8,6 +8,7 @@ I use github because it is anonymous for my students. I use passwords because if
 I have a plan. Follow the plan. You will pass.
 
 BootCamp Process:
+0. Intro
 1. Glossary to flashcards
 2. Flashcard process
 3. Mindmapping
@@ -16,10 +17,10 @@ BootCamp Process:
 6. 10 topics from 8 domains
 
 For each topic:
-A. One Concept
-B. Threats & Controls
-C. Case process
-D. One Exam question
+A. One Concept - from mindmap
+B. Threats & Controls - activity
+C. Case - activity
+D. Exam practice
 E. Q&A
 Next topic
 
