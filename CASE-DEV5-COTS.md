@@ -3,7 +3,6 @@
 <p>NOTE: You are a CISO for STATE OF TEXAS<br></p>
 <p>SOURCE: https://www.crn.com/news/security/connectwise-tool-used-as-entry-point-in-texas-ransomware-attack<br></p>
 <p>These articles have been snipped- Pleas read to stop point for class<br></p>
-
     <li>An on-premises version of ConnectWise Control was used to seed the endpoints in a ransomware attack in Texas last month, and ConnectWise is working with law enforcement as it investigates how the attack happened and who carried it out, ConnectWise
         Chief Information and Security Officer John Ford told CRN.</li>
     <li>In the case of the Aug. 16 Lone Star State ransomware attack—which resulted in portions of 22 town and county networks being locked behind encryption keys—Ford said that because the MSP partner used an on-premises version of ConnectWise Control he
