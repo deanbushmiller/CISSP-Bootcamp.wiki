@@ -27,7 +27,7 @@
     </li>
     <li>As much as the company has been battered by the spike in ransomware attacks nationwide, ConnectWise has moved to become recognized as a leader in best security practices and educating MSPs about the risks to their networks, said Ford.</li>
     <li>ConnectWise recently said that it is forming a Technology Solution Provider Information Sharing and Analysis Organization to “join hands with all of the vendors out there.”</li>
-    <p>STOP READING FOR CLASS<p/>
+    <p><b>STOP READING FOR CLASS<b/><p/>
     <li>Techical details from Infraguard</li>
     <li>This is new information that we have asked to be able to share specifically with this group.&nbsp; The MSP was using a Remote Monitoring and Management product called ScreenConnect (now called ConnectWise).&nbsp; This software gave administrative
         rights to the machines it was installed on.&nbsp; We learned on Monday it has been used in another event (non-governmental) that has not yet made it into the public domain.&nbsp; Other RMM tools we've seen reports on having been used in other
