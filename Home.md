@@ -35,3 +35,21 @@ Overview:
 Reading links: 2021 CISSP Domain Topic Core Readings mindmap- in main download.
 Mindmaps zipped in the main download.
 Case links are on the right as separate wiki pages.
+
+Readings:
+In each one of the mind maps I point to particular readings for that domain. Read those readings from O'Reilly and NIST. 
+ If you need one book it's going to be very large and from many authors because the CISSP is about management. You need to know the technology and the security but from a management perspective. So what book can you get: 
+Information Security Management Handbook, 6th edition 
+You might think newer is better- nope. Management concepts do not change much.
+For used $8.00-$20 best deal and full book
+https://www.amazon.com/gp/product/0849319978/
+
+The CD version is very expensive:
+https://www.amazon.com/Information-Security-Management-Handbook-CD-ROM/dp/1466567260/
+https://www.routledge.com/Information-Security-Management-Handbook-2013-CD-ROM-Edition/OHanley-Tiller/p/book/9781466567269 
+
+Please do not buy/read:
+"all in one books"- they are not.
+"official guides" - they are not.
+individual volumes of Information Security Management Handbook
+These are confusing by design.
