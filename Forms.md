@@ -4,6 +4,7 @@
 
 # We will refresh at class time
 
+* http://expandingsecurity.com/CISSP-black
 * http://expandingsecurity.com/CISSP-pink
 * http://expandingsecurity.com/CISSP-red
 * http://expandingsecurity.com/CISSP-orange
