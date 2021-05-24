@@ -9,5 +9,5 @@
 * http://expandingsecurity.com/CISSP-orange
 * http://expandingsecurity.com/CISSP-green
 * http://expandingsecurity.com/CISSP-blue
-* http://expandingsecurity.com/CISSP-purple
+* http://expandingsecurity.com/CISSP-brown
 
