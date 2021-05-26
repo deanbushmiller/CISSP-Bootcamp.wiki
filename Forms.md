@@ -1,12 +1,11 @@
 # Collect the links open in new tabs save them to book marks
-
-# Until class starts these will either lead to test page or a google form that is not open for input.
+## Until class starts these will either lead to test page or a google form that is not open for input.
 
 * http://expandingsecurity.com/CISSP-black = warm up survey
 * http://expandingsecurity.com/CISSP-yellow = Open Q&A anytime, any subject of CISSP
 
 # We use these excises input forms to prepare you for exam question types.
-# These are multiple input forms: for every domain you may do this more than once.
+## These are multiple input forms: for every domain you may do this more than once.
 
 * http://expandingsecurity.com/CISSP-red = Threats & Controls
 * http://expandingsecurity.com/CISSP-orange = SDLC security
