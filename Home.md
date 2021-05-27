@@ -49,8 +49,8 @@ Please do not buy/read:
 Information Security Management Handbook, 6th edition 
 You might think newer is better- nope. Management concepts do not change much.
 For used $8.00-$20 best deal and full book
-*https://www.amazon.com/gp/product/0849319978/
+* https://www.amazon.com/gp/product/0849319978/
 The CD version is very expensive and long (+8000 pages):
-*https://www.amazon.com/Information-Security-Management-Handbook-CD-ROM/dp/1466567260/
-*https://www.routledge.com/Information-Security-Management-Handbook-2013-CD-ROM-Edition/OHanley-Tiller/p/book/9781466567269 
+* https://www.amazon.com/Information-Security-Management-Handbook-CD-ROM/dp/1466567260/
+* https://www.routledge.com/Information-Security-Management-Handbook-2013-CD-ROM-Edition/OHanley-Tiller/p/book/9781466567269 
 
