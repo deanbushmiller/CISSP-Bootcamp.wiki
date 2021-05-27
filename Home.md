@@ -28,14 +28,18 @@ Next topic
 
 Someone will try to sell you a shortcut. There are no shortcuts. There is no all-in-one.
 
-Download the all the files from the main. they are all either HTML files or PDF.
-The password will be given in the O' presentation.
-file names:
-Glossary: CISSP-glossary2021-v6.zip
-Overview: 
+Download the all the files from the main. 
+
+File overview:
+## On Github:
+M01-CISSP-o-bootcamp-intro20210527.html = The introduction to the plan.
+M02-2021CISSPDomainsTopics-readingsv0527.html = Reading links & exercise links that will work if you have an O' account. The forms links are on at class time. This file also contains case reading links; which are also on the right as separate wiki pages.
+## On O' Site:
+Glossary = CISSP-glossary2021-v6.pdf
+12 of 50 Mindmaps for class. These will not print well 24x32 = CISSP-MM-O-2021-2-day.pdf
 Reading links: 2021 CISSP Domain Topic Core Readings mindmap- in main download.
-Mindmaps zipped in the main download.
-Case links are on the right as separate wiki pages.
+How to build Note cards correctly = O’ CISSP notecards.pdf
+
 
 Readings:
 In each one of the mind maps I point to particular readings for that domain. Read those readings from O'Reilly and NIST. 
