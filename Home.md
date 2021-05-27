@@ -26,9 +26,9 @@ F. Optional Risk exercise, SDLC exercise
 Loop to next topic
 
 
-##Someone will try to sell you a shortcut. There are no shortcuts. There is no all-in-one.
+## Someone will try to sell you a shortcut. There are no shortcuts. There is no all-in-one.
 
-##File overview:
+## File overview:
 ### On Github:
 *M01-CISSP-o-bootcamp-intro20210527.html = The introduction to the plan.
 *M02-2021CISSPDomainsTopics-readingsv0527.html = Reading links & exercise links that will work if you have an O' account. (see readings below) The forms links are on at class time. This file also contains case study links.
