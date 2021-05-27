@@ -19,9 +19,10 @@ BootCamp Process:
 For each topic:
 A. One Concept - from mindmap
 B. Threats & Controls - activity
-C. Case - activity
+C. Case activity
 D. Exam practice
 E. Q&A
+F. Optional Risk exercise, SDLC exercise
 Next topic
 
 
