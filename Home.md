@@ -7,7 +7,7 @@ I use github because it is anonymous for my students. I use passwords because if
 
 I have a plan. Follow the plan. You will pass.
 
-BootCamp Process:
+## BootCamp Process:
 0. Intro
 1. Glossary to flashcards
 2. Flashcard process
@@ -23,38 +23,34 @@ C. Case activity
 D. Exam practice
 E. Q&A
 F. Optional Risk exercise, SDLC exercise
-Next topic
+Loop to next topic
 
 
-Someone will try to sell you a shortcut. There are no shortcuts. There is no all-in-one.
+##Someone will try to sell you a shortcut. There are no shortcuts. There is no all-in-one.
 
-Download the all the files from the main. 
+##File overview:
+### On Github:
+*M01-CISSP-o-bootcamp-intro20210527.html = The introduction to the plan.
+*M02-2021CISSPDomainsTopics-readingsv0527.html = Reading links & exercise links that will work if you have an O' account. (see readings below) The forms links are on at class time. This file also contains case study links.
 
-File overview:
-## On Github:
-M01-CISSP-o-bootcamp-intro20210527.html = The introduction to the plan.
-M02-2021CISSPDomainsTopics-readingsv0527.html = Reading links & exercise links that will work if you have an O' account. The forms links are on at class time. This file also contains case reading links; which are also on the right as separate wiki pages.
 ## On O' Site:
 Glossary = CISSP-glossary2021-v6.pdf
 12 of 50 Mindmaps for class. These will not print well 24x32 = CISSP-MM-O-2021-2-day.pdf
 Reading links: 2021 CISSP Domain Topic Core Readings mindmap- in main download.
 How to build Note cards correctly = O’ CISSP notecards.pdf
 
-
-Readings:
-In each one of the mind maps I point to particular readings for that domain. Read those readings from O'Reilly and NIST. 
- If you need one book it's going to be very large and from many authors because the CISSP is about management. You need to know the technology and the security but from a management perspective. So what book can you get: 
+## Readings:
+Read those readings from O'Reilly and NIST.
+Please do not buy/read:
+*"all in one books"- they are not.
+*"official guides" - they are not.
+* again someone will sell you a left nostril inhaler with your state motto - but they are about the $$$$
+### If you need one book it's going to be very large and from many authors because the CISSP is about management.
 Information Security Management Handbook, 6th edition 
 You might think newer is better- nope. Management concepts do not change much.
 For used $8.00-$20 best deal and full book
-https://www.amazon.com/gp/product/0849319978/
+*https://www.amazon.com/gp/product/0849319978/
+The CD version is very expensive and long (+8000 pages):
+*https://www.amazon.com/Information-Security-Management-Handbook-CD-ROM/dp/1466567260/
+*https://www.routledge.com/Information-Security-Management-Handbook-2013-CD-ROM-Edition/OHanley-Tiller/p/book/9781466567269 
 
-The CD version is very expensive:
-https://www.amazon.com/Information-Security-Management-Handbook-CD-ROM/dp/1466567260/
-https://www.routledge.com/Information-Security-Management-Handbook-2013-CD-ROM-Edition/OHanley-Tiller/p/book/9781466567269 
-
-Please do not buy/read:
-"all in one books"- they are not.
-"official guides" - they are not.
-individual volumes of Information Security Management Handbook
-These are confusing by design.
