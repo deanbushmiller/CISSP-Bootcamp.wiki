@@ -8,9 +8,9 @@
 ## These are multiple input forms: for every domain you may do this more than once.
 
 * http://expandingsecurity.com/CISSP-red = Threats & Controls
-* http://expandingsecurity.com/CISSP-orange = SDLC security
 * http://expandingsecurity.com/CISSP-green = Risk Management and Assessment
 * http://expandingsecurity.com/CISSP-blue = Case Study
+* http://expandingsecurity.com/CISSP-orange = SDLC Security
 * http://expandingsecurity.com/CISSP-brown = Quiz
 
 ## At end of class
