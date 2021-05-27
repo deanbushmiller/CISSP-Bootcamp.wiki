@@ -16,8 +16,8 @@
 ## At end of class
 * If you want to know if you will pass and what it will take.
 * Completed all your inputs: I can tell you with a 80% confident interval how long your exam study plan will take you
-* Optionally take a 120 question post class FREE practice exam (sign up below) 
-* I can tell you with a 95% confident interval how long your exam study plan will take you
+*
+* I can tell you with a 90% confident interval how long your exam study plan will take you if you signup below and do more
 * You must attend the live class and complete your survey to get an account
 * http://expandingsecurity.com/CISSP-pink = Accounts on VMLT
 
