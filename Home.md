@@ -55,3 +55,6 @@ The CD version is very expensive and long (+8000 pages):
 * https://www.amazon.com/Information-Security-Management-Handbook-CD-ROM/dp/1466567260/
 * https://www.routledge.com/Information-Security-Management-Handbook-2013-CD-ROM-Edition/OHanley-Tiller/p/book/9781466567269 
 
+## want my quizzer:
+* https://docs.google.com/forms/d/1xIraJSqu9hrzmi30gfnEvFcFWzmWkt0YJI_poTNYZ6Q
+
