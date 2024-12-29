@@ -12,27 +12,25 @@ I have a plan. Follow the plan. You will pass.
 3. Mindmapping
 4. How CISSP exam is different
 5. Downloads/links/quizzes
-6. 10 topics from 8 domains
+6. 8 topics from 8 domains
 
 For each topic:
-A. One Concept - from mindmap
-B. Threats & Controls - activity
-C. Case activity
-D. Exam practice
-E. Q&A
-F. Optional Risk exercise, SDLC exercise
+A. One sub domain mindmap with Q&A
+B. Threats & Controls
+C. Risk Analysis
+D. Best Practices
+E. Standards Protocols Algorithms
+E. System Development Life Cycle
 Loop to next topic
-
 
 ## Someone will try to sell you a shortcut. There are no shortcuts. There is no all-in-one.
 
 ## File overview:
 ### On Github:
-* readings folder can be placed in a LLM RAG or google notebookLM
-* do not ask Ai to teach you CISSP - it cannot
+* 24 Readings in main github folder can be placed in a LLM RAG or google notebookLM - always read original 
 
 ## On O' Site:
-Glossary = CISSP-glossary2021-v6.pdf
+Glossary = CISSP-glossary.pdf
 8 of 50 Mindmaps for class as PDF's you must sign up for class
 
 ## Readings:
@@ -44,7 +42,6 @@ Please do not buy/read:
 ### If you need one book it's going to be very large and from many authors because the CISSP is about management.
 Information Security Management Handbook, 6th edition 
 * You might think newer is better- nope. Management concepts do not change much.
-* This might vanish http://www.blacksheepnetworks.com/security/info/misc/handbook/ewtoc.html
 * For used $8.00-$20 best deal and full book
 * https://www.amazon.com/gp/product/0849319978/
 The CD version is very expensive and out of print (+8000 pages):
